@@ -11,13 +11,13 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
-export const playfair = Playfair_Display({
+const playfair = Playfair_Display({
   subsets: ["latin"],
   weight: ["400", "600"],
   variable: "--font-subtitle",
 });
 
-export const cinzel = Cinzel({
+const cinzel = Cinzel({
   subsets: ["latin"],
   weight: ["400", "700"],
   variable: "--font-display",
