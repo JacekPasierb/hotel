@@ -1,0 +1,42 @@
+.aboutWrapper {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.textContent {
+  flex: 1;
+  min-width: 280px;
+  color: #c3b7aa;
+}
+
+.imageWrapper {
+  flex: 1;
+  min-width: 280px;
+
+  
+}
+
+.description {
+  font-family: var(--font-subtitle);
+  line-height: 1.6;
+  font-size: 1rem;
+  max-width: 500px;
+
+  color: #cfcfcf;
+}
+
+.image {
+  border-radius: 8px;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+
+}
+
+@media screen and (min-width: 1200px) {
+  .description {
+    font-size: 1.5rem;
+  }
+}

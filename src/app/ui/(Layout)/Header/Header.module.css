@@ -1,0 +1,48 @@
+.background {
+  background-image: url("/images/bgim.png");
+  background-size: cover;
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  height: 100vh;
+
+  align-content: center;
+}
+
+.layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: var(--color-text-hero);
+}
+
+.heroTitle {
+  font-size: 2rem;
+}
+.heroSubtitle {
+  font-family: var(--font-subtitle);
+  font-size: 1rem;
+}
+
+@media screen and (min-width: 480px) {
+}
+
+@media screen and (min-width: 768px) {
+  .heroTitle {
+    font-size: 4rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.5rem;
+  }
+}
+
+@media screen and (min-width: 1200px) {
+  .heroTitle {
+    font-size: 6rem;
+  }
+  .heroSubtitle {
+    font-size: 2rem;
+  }
+}
